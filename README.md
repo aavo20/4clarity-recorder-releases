@@ -5,16 +5,17 @@ Official installer downloads and release notes for **4Clarity**.
 The application source code is private. This public repository contains only
 release metadata, downloadable installers, and signed update packages.
 
-## Download 4Clarity 0.3.2
+## Download 4Clarity 0.4.0
 
 | Platform | Device | Download | Release notes |
 | --- | --- | --- | --- |
-| Windows | x64 PC (Intel or AMD) | [Windows installer (.exe)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.3.2/4Clarity_0.3.2_x64-setup.exe) | [0.3.2 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.3.2) |
-| macOS | Apple Silicon Mac (M-series) | [Apple Silicon installer (.dmg)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.3.2/4Clarity_0.3.2_aarch64.dmg) | [0.3.2 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.3.2) |
-| macOS | Intel Mac | [Intel installer (.dmg)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.3.2/4Clarity_0.3.2_x86_64.dmg) | [0.3.2 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.3.2) |
+| Windows | x64 PC (Intel or AMD) | [Windows installer (.exe)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.4.0/4Clarity_0.4.0_x64-setup.exe) | [0.4.0 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.4.0) |
+| macOS | Apple Silicon Mac (M-series) | [Apple Silicon installer (.dmg)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.4.0/4Clarity_0.4.0_aarch64.dmg) | [0.4.0 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.4.0) |
 
-**Choose one installer for your device from the table above.** Not sure which Mac
-you have? See [Choosing a Mac Download](#choosing-a-mac-download).
+**Intel Mac:** [Download 4Clarity 0.3.2 (.dmg)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.3.2/4Clarity_0.3.2_x86_64.dmg), the latest release available for Intel Macs.
+
+**Choose one installer for your device.** See
+[Choosing a Mac Download](#choosing-a-mac-download) if you're unsure which Mac you have.
 
 The `.app.tar.gz`, `.sig`, and `latest.json` files in the release assets are used
 by in-app updates; you do not need to download them manually. The automatically
@@ -23,58 +24,55 @@ generated **Source code** archives are not application installers.
 All published versions and their release notes are available on the
 [Releases page](https://github.com/aavo20/4clarity-recorder-releases/releases).
 
-## What's New in 0.3.2
+## What's New in 0.4.0
 
-- **Keep several summaries for one recording:** generate a new summary without
-  replacing earlier results, browse saved summaries, rename them, and choose
-  which one to share or export.
-- **Create summary templates from scratch:** define your own instructions,
-  section headings, and section order in **Settings > Summaries**.
-- **Manage project contacts from the header:** link existing contacts or create
-  and assign a new contact without leaving the project.
-- **Smaller recordings:** new recordings use compact audio archives after
-  verification. Playback, transcription, and ZIP export work with these files,
-  and older WAV recordings remain readable.
-- **A more compact recording workspace:** aligned title and tabs, recording
-  actions in the header, transcript tools above the text, and an expandable
-  bottom player. Choose summary formats from tiles on the Summary page.
-- **Updated speaker separation and audio handling:** reduced repeated remote
-  speech in final transcripts when using loudspeakers, and preserved gaps in
-  recorded macOS system audio so both audio tracks keep the same timeline.
-- **Clearer processing and more resilient settings:** the final transcript,
-  speakers, and player become available together after required processing.
-  Failed settings changes show retryable errors, and unreadable settings are
-  preserved.
+- **Cloud summaries and titles (beta).** Sign in to generate summaries and
+  recording titles in the cloud. Audio stays on your device. You can turn
+  cloud processing off in **Settings > Summaries**.
+- **Voice recognition (beta).** 4Clarity can identify recurring speakers from
+  earlier recordings. Voice data stays on your device and can be cleared.
+- **Redesigned workspace.** Customize Overview and browse refreshed Recordings,
+  Projects, and Contacts. Settings opens inside the main window.
+- **Welcome and synced profiles.** Sign in with Google or an email code, or
+  continue as a guest. Accounts sync your name, photo, occupations, and
+  alternate names across devices.
+- **Automatic summaries and meeting minutes.** New recordings and imported
+  audio can get a summary when the transcript is ready. Generate meeting
+  minutes as a separate summary.
+- **Background offline preparation.** Missing local processing components
+  download in the background when the app launches.
 
-See the [full release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.3.2)
+See the [full release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.4.0)
 for all changes.
 
 ## Updating an Existing Installation
 
-**Upgrading from 0.2.4 or earlier:** download the 0.3.2 installer for your computer
-from the table above and run it to upgrade your existing installation.
+**Windows x64 and Apple Silicon:** on official builds from 0.2.5 onward, check
+for updates in **Settings > About**. Download 0.4.0, then choose
+**Install and restart** when you're ready.
 
-**On 0.2.5 or later:** official release builds support signed in-app updates.
-Check for updates in **Settings > About**. Download an available update with
-progress and cancellation controls, then choose **Install and restart**.
-Installation never starts silently. You can also use the installers above.
+**Upgrading from 0.2.4 or earlier:** download the installer for your device
+above and run it to upgrade your existing installation.
+
+**Intel Mac:** stay on 0.3.2. A check for updates may report an error because
+the 0.4.0 update feed serves Apple Silicon and Windows x64.
 
 ## Choosing a Mac Download
 
-Open **Apple menu > About This Mac** and check the processor information:
+Open **Apple menu > About This Mac** to check your processor:
 
-- If it shows **Chip: Apple M-series**, download the Apple Silicon DMG.
-- If it shows **Processor: Intel**, download the Intel DMG.
+- If it shows **Chip: Apple M-series**, download the 0.4.0 DMG for Apple Silicon.
+- If it shows **Processor: Intel**, download the 0.3.2 DMG for Intel.
 
 Both macOS builds require macOS 14.2 or later.
 
 ## Install on Windows
 
-1. Download `4Clarity_0.3.2_x64-setup.exe` from the table above.
+1. Download `4Clarity_0.4.0_x64-setup.exe` from the table above.
 2. Open the installer and follow the setup prompts.
 3. Launch 4Clarity from the Start menu or desktop shortcut.
 
-The Windows installer is not currently code-signed. Microsoft Defender
+The Windows installer does not carry an Authenticode signature. Microsoft Defender
 SmartScreen may ask for confirmation. Only continue when the installer was
 downloaded from this repository.
 
@@ -95,19 +93,12 @@ that prevents an otherwise valid application from opening normally.
 ## Local Models
 
 Transcription, speaker separation, and summary models are not included in the
-installer. Required components are downloaded when first needed. To prepare for
-offline work or manage existing downloads, open
-**Settings > General > Local components**.
+installer. Starting in 0.4.0, missing components download in the background
+when the app launches. Check progress or retry from **Settings > General**.
 
-**Since 0.2.6:** summaries and automatic recording titles use Qwen3 4B. The new
-summary component is about **2.5 GB** and must be downloaded even if you have an
-older summary model. Prepare it in Local components before working offline, or
-download it when generating your next summary. Automatic title generation does
-not start this download on its own.
-
-**In 0.3.2:** speaker separation uses updated local components. The next use
-with system audio may need an additional download. Prepare the components in
-Local components before working offline; existing transcripts remain available.
+Local summaries and automatic recording titles use Qwen3 4B. The summary
+component is about **2.5 GB**. Download it before working offline, even if an
+older summary model is already installed.
 
 Existing recordings and summaries remain available. Upgrading does not
 regenerate saved summaries or delete older model files; unused models can be
