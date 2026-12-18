@@ -5,12 +5,12 @@ Official installer downloads and release notes for **4Clarity**.
 The application source code is private. This public repository contains only
 release metadata, downloadable installers, and signed update packages.
 
-## Download 4Clarity 0.4.0
+## Download 4Clarity 0.5.0
 
 | Platform | Device | Download | Release notes |
 | --- | --- | --- | --- |
-| Windows | x64 PC (Intel or AMD) | [Windows installer (.exe)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.4.0/4Clarity_0.4.0_x64-setup.exe) | [0.4.0 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.4.0) |
-| macOS | Apple Silicon Mac (M-series) | [Apple Silicon installer (.dmg)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.4.0/4Clarity_0.4.0_aarch64.dmg) | [0.4.0 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.4.0) |
+| Windows | x64 PC (Intel or AMD) | [Windows installer (.exe)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.5.0/4Clarity_0.5.0_x64-setup.exe) | [0.5.0 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.5.0) |
+| macOS | Apple Silicon Mac (M-series) | [Apple Silicon installer (.dmg)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.5.0/4Clarity_0.5.0_aarch64.dmg) | [0.5.0 release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.5.0) |
 
 **Intel Mac:** [Download 4Clarity 0.3.2 (.dmg)](https://github.com/aavo20/4clarity-recorder-releases/releases/download/v0.3.2/4Clarity_0.3.2_x86_64.dmg), the latest release available for Intel Macs.
 
@@ -24,51 +24,54 @@ generated **Source code** archives are not application installers.
 All published versions and their release notes are available on the
 [Releases page](https://github.com/aavo20/4clarity-recorder-releases/releases).
 
-## What's New in 0.4.0
+## What's New in 0.5.0
 
-- **Cloud summaries and titles (beta).** Sign in to generate summaries and
-  recording titles in the cloud. Audio stays on your device. You can turn
-  cloud processing off in **Settings > Summaries**.
-- **Voice recognition (beta).** 4Clarity can identify recurring speakers from
-  earlier recordings. Voice data stays on your device and can be cleared.
-- **Redesigned workspace.** Customize Overview and browse refreshed Recordings,
-  Projects, and Contacts. Settings opens inside the main window.
-- **Welcome and synced profiles.** Sign in with Google or an email code, or
-  continue as a guest. Accounts sync your name, photo, occupations, and
-  alternate names across devices.
-- **Automatic summaries and meeting minutes.** New recordings and imported
-  audio can get a summary when the transcript is ready. Generate meeting
-  minutes as a separate summary.
-- **Background offline preparation.** Missing local processing components
-  download in the background when the app launches.
+- **Tasks (beta).** A Tasks page with Inbox, Today, Upcoming, No date, and Done
+  lists. Type a task in one line and 4Clarity reads its owner, date, priority,
+  and project. Switch a list to a board or change several tasks at once.
+- **Tasks found in your recordings (beta).** After a cloud summary, 4Clarity
+  lists what people agreed to do. Review them in the recording's Tasks tab or
+  in Inbox, and add the ones you want.
+- **Ask 4Clarity (beta).** Ask about a recording and get answers that link to
+  the moments they quote. With cloud processing, ask across all your
+  recordings.
+- **Search what recordings say.** The top-bar search looks through
+  transcripts, summaries, people, tags, and projects.
+- **A clearer sidebar.** Home and Tasks sit at the top, pinned recordings stay
+  at the top of Recordings, and each section folds.
+- **A live transcript that shows what is happening.** See who is talking and
+  how far behind the text is, and get a warning when the microphone sends only
+  silence.
+- **No Keychain prompt after updating on macOS.** Your account comes back
+  without a password dialog.
 
-See the [full release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.4.0)
+See the [full release notes](https://github.com/aavo20/4clarity-recorder-releases/releases/tag/v0.5.0)
 for all changes.
 
 ## Updating an Existing Installation
 
 **Windows x64 and Apple Silicon:** on official builds from 0.2.5 onward, check
-for updates in **Settings > About**. Download 0.4.0, then choose
+for updates in **Settings > About**. Download 0.5.0, then choose
 **Install and restart** when you're ready.
 
 **Upgrading from 0.2.4 or earlier:** download the installer for your device
 above and run it to upgrade your existing installation.
 
 **Intel Mac:** stay on 0.3.2. A check for updates may report an error because
-the 0.4.0 update feed serves Apple Silicon and Windows x64.
+the 0.5.0 update feed serves Apple Silicon and Windows x64.
 
 ## Choosing a Mac Download
 
 Open **Apple menu > About This Mac** to check your processor:
 
-- If it shows **Chip: Apple M-series**, download the 0.4.0 DMG for Apple Silicon.
+- If it shows **Chip: Apple M-series**, download the 0.5.0 DMG for Apple Silicon.
 - If it shows **Processor: Intel**, download the 0.3.2 DMG for Intel.
 
 Both macOS builds require macOS 14.2 or later.
 
 ## Install on Windows
 
-1. Download `4Clarity_0.4.0_x64-setup.exe` from the table above.
+1. Download `4Clarity_0.5.0_x64-setup.exe` from the table above.
 2. Open the installer and follow the setup prompts.
 3. Launch 4Clarity from the Start menu or desktop shortcut.
 
@@ -95,6 +98,10 @@ that prevents an otherwise valid application from opening normally.
 Transcription, speaker separation, and summary models are not included in the
 installer. Starting in 0.4.0, missing components download in the background
 when the app launches. Check progress or retry from **Settings > General**.
+
+0.5.0 uses a new local speaker-separation engine. Its components download in
+the background on the first launch after updating; existing transcripts stay as
+they are.
 
 Local summaries and automatic recording titles use Qwen3 4B. The summary
 component is about **2.5 GB**. Download it before working offline, even if an
